@@ -1,3 +1,22 @@
 {
- "apps": []
+ "apps": [
+  {
+   "name": "Hiếu Studio",
+   "pkg": "io.github.htldhnh2003.twa",
+   "version": "5.7.1",
+   "versionCode": 12,
+   "file": "HieuStudio-v5.7.1.apk",
+   "sha256": "d9916b1059c8e17e730c17d82c51d2efe48fe9d526411dcc7fa40faf94304800",
+   "size": 1380560
+  },
+  {
+   "name": "Góc học tập của Thanh",
+   "pkg": "vn.luc.gochoctap",
+   "version": "1.9.49",
+   "versionCode": 91,
+   "file": "GocHocTap-v1.9.49.apk",
+   "sha256": "83c9a6f0c5420148daec5d0d30caa8468999db84b6cdc7657757c4218129e71f",
+   "size": 18096926
+  }
+ ]
 }

@@ -12,11 +12,11 @@
   {
    "name": "Góc học tập của Thanh",
    "pkg": "vn.luc.gochoctap",
-   "version": "1.9.49",
-   "versionCode": 91,
-   "file": "GocHocTap-v1.9.49.apk",
-   "sha256": "83c9a6f0c5420148daec5d0d30caa8468999db84b6cdc7657757c4218129e71f",
-   "size": 18096926
+   "version": "1.9.50",
+   "versionCode": 92,
+   "file": "GocHocTap-v1.9.50.apk",
+   "sha256": "665aadb59239a25aadb99a5d6e19b80c587e95c49745387b17a7468b8af82dd8",
+   "size": 18174936
   }
  ]
 }

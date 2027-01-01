@@ -3,10 +3,10 @@
   {
    "name": "Hiếu Studio",
    "pkg": "io.github.htldhnh2003.twa",
-   "version": "5.7.1",
-   "versionCode": 12,
-   "file": "HieuStudio-v5.7.1.apk",
-   "sha256": "d9916b1059c8e17e730c17d82c51d2efe48fe9d526411dcc7fa40faf94304800",
+   "version": "5.7.2",
+   "versionCode": 13,
+   "file": "HieuStudio-v5.7.2.apk",
+   "sha256": "bf9639f866e5a6ddef5c72fe01ea48422c971ab8b33f0a768b34882c667f8611",
    "size": 1380560
   },
   {
